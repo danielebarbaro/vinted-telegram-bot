@@ -1,0 +1,16 @@
+{
+  "name": "vinted-telegram-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot per pubblicare inserzioni su Vinted IT via browser automation",
+  "main": "src/main.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/main.js",
+    "dev": "node --watch src/main.js"
+  },
+  "dependencies": {
+    "telegraf": "^4.16.3",
+    "puppeteer": "^23.11.1",
+    "dotenv": "^16.4.7"
+  }
+}

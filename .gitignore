@@ -1,0 +1,5 @@
+node_modules/
+browser-data/
+.env
+/tmp/vinted_*
+*.log
