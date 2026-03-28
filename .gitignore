@@ -3,3 +3,5 @@ browser-data/
 .env
 /tmp/vinted_*
 *.log
+.worktrees/
+categories.json
